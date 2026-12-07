@@ -1,6 +1,6 @@
 # Hola, soy Santino Zarate 👋
 
-Estudiante de **Ingeniería Informática** en Argentina. Me gusta construir productos que usa gente real y venderlos cara a cara.
+Estudiante de **Ingeniería Informática** en Argentina.
 
 ---
 
